@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HTML Formatting, Quotations, Comments, and Colors</title>
+  </head>
+  <body>
+    <!-- ======= HTML FORMATTING ======= -->
+    <h2>1. HTML Text Formatting</h2>
+
+    <p><b>Bold text</b> menggunakan tag &lt;b&gt;</p>
+    <p>
+      <strong>Strong text</strong> menggunakan tag &lt;strong&gt; (lebih
+      bermakna)
+    </p>
+    <p><i>Italic text</i> menggunakan tag &lt;i&gt;</p>
+    <p><em>Emphasized text</em> menggunakan tag &lt;em&gt; (ditekankan)</p>
+    <p><mark>Marked text</mark> menggunakan tag &lt;mark&gt; (highlight)</p>
+    <p><small>Small text</small> menggunakan tag &lt;small&gt;</p>
+    <p>Ini adalah <del>text yang dihapus</del> menggunakan tag &lt;del&gt;</p>
+    <p>
+      Ini adalah <ins>text yang disisipkan</ins> menggunakan tag &lt;ins&gt;
+    </p>
+    <p>Text subscript: H<sub>2</sub>O (pakai &lt;sub&gt;)</p>
+    <p>Text superscript: X<sup>2</sup> (pakai &lt;sup&gt;)</p>
+
+    <hr />
+
+    <!-- ======= HTML QUOTATIONS ======= -->
+    <h2>2. HTML Quotations</h2>
+
+    <p>Ini adalah contoh penggunaan <code>&lt;blockquote&gt;</code>:</p>
+    <blockquote cite="https://www.w3schools.com">
+      W3Schools is a great resource to learn web development.
+    </blockquote>
+
+    <p>
+      Ini adalah contoh penggunaan <code>&lt;q&gt;</code>:
+      <q>Kutipan singkat di dalam teks.</q>
+    </p>
+
+    <p>
+      Penggunaan <code>&lt;abbr&gt;</code>:
+      <abbr title="HyperText Markup Language">HTML</abbr> adalah bahasa markup
+      untuk membuat halaman web.
+    </p>
+
+    <p>Penggunaan <code>&lt;address&gt;</code>:</p>
+    <address>
+      Ditulis oleh Zaa Phyna<br />
+      Kangean, Sumenep<br />
+      Indonesia
+    </address>
+
+    <p>
+      Penggunaan <code>&lt;cite&gt;</code>: <cite>Belajar HTML</cite> adalah
+      buku favoritku.
+    </p>
+
+    <p>
+      Penggunaan <code>&lt;bdo&gt;</code>:
+      <bdo dir="rtl">Tulisan ini dari kanan ke kiri.</bdo>
+    </p>
+
+    <hr />
+
+    <!-- ======= HTML COMMENTS ======= -->
+    <h2>3. HTML Comments</h2>
+
+    <!-- Ini adalah komentar HTML -->
+    <p>
+      Komentar tidak akan terlihat di halaman, tapi bisa dibaca di kode sumber.
+    </p>
+    <!-- Komentar juga bisa digunakan untuk menonaktifkan kode -->
+    <!-- <p>Ini tidak akan ditampilkan di browser</p> -->
+
+    <hr />
+
+    <!-- ======= HTML COLORS ======= -->
+    <h2>4. HTML Colors</h2>
+
+    <p style="color: red">Ini teks dengan warna merah (color name)</p>
+    <p style="color: #00ff00">Ini teks dengan warna hijau terang (hex code)</p>
+    <p style="color: rgb(0, 0, 255)">Ini teks dengan warna biru (RGB)</p>
+    <p style="color: hsl(300, 100%, 25%)">
+      Ini teks dengan warna HSL ungu gelap
+    </p>
+
+    <p style="background-color: lightblue">
+      Ini teks dengan latar belakang biru muda
+    </p>
+    <p style="border: 2px solid orange; color: orange">
+      Teks ini memiliki warna oranye dan border oranye
+    </p>
+    <p style="color: rgba(255, 0, 0, 0.5)">
+      Teks ini merah dengan transparansi (RGBA)
+    </p>
+    <p style="color: hsla(120, 100%, 25%, 0.7)">
+      Teks ini hijau gelap dengan transparansi (HSLA)
+    </p>
+  </body>
+</html>
